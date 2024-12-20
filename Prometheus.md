@@ -31,15 +31,19 @@ docker run -d --name=prometheus -p 9090:9090 -v {yml 파일 위치}:/etc/prometh
 ```
 <img width="800px" alt="docker로 실행" src="https://github.com/user-attachments/assets/35634be1-c4b0-4915-a0fb-4ee1b72521ca">
 
+- 위치 pwd 명령어로 확인 가능
 
 ## 화면
-### localhost:8080/actuator/prometheus : prometheus가 수집할 수 있는 데이터
+### prometheus가 수집할 수 있는 데이터
+- localhost:8080/actuator/prometheus
 <img width="800px" alt="prometheus 매트릭" src="https://github.com/user-attachments/assets/c2576322-992c-4236-909e-e6612c5c38f1">
 
-### localhost:9090/ : prometheus 서버 (도커 실행)
+### prometheus 서버 (도커 실행)
+- localhost:9090/
 <img width="800px" alt="prometheus 서버" src="https://github.com/user-attachments/assets/61284b51-ee51-4490-b8ba-aed5ee384ba7">
 
-### localhost:9090/targets ( status -> target ) : 실행 중인 스프링 application의 매트릭스 수집 중인 것을 확인
+### 실행 중인 스프링 application의 매트릭스 수집 중인 것을 확인
+- localhost:9090/targets ( status -> target )
 <img width="800px" alt="로그 수집 중" src="https://github.com/user-attachments/assets/54e86ec2-9608-43c3-98de-5b856dd8b38b">
 
 
