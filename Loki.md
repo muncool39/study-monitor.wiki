@@ -18,6 +18,7 @@ implementation 'com.github.loki4j:loki-logback-appender:1.5.1'
 - `loki-config.yml`
 
 각 파일 참고
+
 ### 오류 로그를 위한 api 추가
 ```Java
 @RestController
@@ -49,17 +50,23 @@ docker run --name loki -v ${loki 설정 파일 저장된 경로}:/mnt/config -p 
 
 
 ## Grafana 설정
-### data source 추가
+**data source 추가**
+
 <img width="800px" alt="loki 소스 추가" src="https://github.com/user-attachments/assets/05487dd6-24ed-4e06-97a1-a018d85720f1">
 
 
 ## 로그 확인
+### 로그 필터 설정
 
-**6-1. 로그 필터 설정**
+<img width="800px" alt="로그 필터 설정" src="https://github.com/user-attachments/assets/cf62eca7-2051-4c2b-9c87-939d80769c1b">
+
 - Line contains -> INFO : 로그 타입 INFO 설정 (info 로그 출력하도록 설정했기 때문)
 - 옆의 + Operations 클릭, Line filters/Line contains 추가 : SampleController 의 로그만 출력하도록 설정 
 - INFO, SampleController 가 포함된 로그를 출력
 - 해당 쿼리 설정 없으면 쌓인 로그 전부 보임, 원하는 정보만 확인할 수 있도록 필터를 만드는 것
 
-**6-2. 확인**
+### 확인
+
+<img width="800px" alt="로그 필터 설정" src="https://github.com/user-attachments/assets/3f28b1f5-17aa-4952-b2b7-2a9791199547">
+
 - Run query 로 로그 확인
